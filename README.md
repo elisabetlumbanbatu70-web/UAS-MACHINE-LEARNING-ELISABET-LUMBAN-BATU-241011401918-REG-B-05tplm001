@@ -75,14 +75,4 @@ Implementasi *Reinforcement Learning* pada peta labirin 7×9 dengan aturan rewar
 - Membandingkan hasil K-Means dan PCA NumPy murni dengan `sklearn.cluster.KMeans` serta `sklearn.decomposition.PCA`.
 - Catatan teknis: nilai varians yang dijelaskan dan pola pengelompokan sejalan, sementara tanda (*sign*) komponen utama PCA dapat berbalik karena arah vektor eigen bersifat simetris.
 
-## Cara Menjalankan
-1. Pastikan `tugas_UAS-elisabet lumban batu-05TPLM001.ipynb` berada satu folder dengan `Kopi_Data.csv`, `Smartphone_Data.csv`, dan `Maze_Map.csv`.
-2. Buka notebook di **Google Colab** atau **Jupyter Notebook**.
-3. Jalankan seluruh sel secara berurutan (**Run All**) agar tidak terjadi `NameError` atau `KeyError`.
-4. Simpan notebook setelah seluruh output dan grafik tampil sebelum di-*commit*.
 
-## Checklist Pengumpulan
-- [ ] Repositori GitHub berstatus **Public**
-- [ ] Seluruh file dataset CSV dan notebook sudah terunggah
-- [ ] Placeholder `[isi dari output notebook ...]` sudah diganti sesuai hasil *Run All* terakhir
-- [ ] `README.md` sudah di-*commit* di branch `main`
